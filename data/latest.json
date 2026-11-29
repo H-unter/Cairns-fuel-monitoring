@@ -342,7 +342,7 @@
   {
     "Site_ID":61470573,
     "Fuel_ID":2,
-    "TransactionDate":"2026-11-29T03:25:18+10:00",
+    "TransactionDate":"2026-11-29T13:25:17+10:00",
     "Price":1.999,
     "Name":"BP Earlville",
     "Address":"395 Mulgrave Rd & Mccoombe Rd",
@@ -352,7 +352,7 @@
   {
     "Site_ID":61470699,
     "Fuel_ID":2,
-    "TransactionDate":"2026-11-26T15:57:13+10:00",
+    "TransactionDate":"2026-11-29T09:51:00+10:00",
     "Price":2.059,
     "Name":"BP Kuranda",
     "Address":"3 Rob Veivers Drive",
@@ -392,8 +392,8 @@
   {
     "Site_ID":61477062,
     "Fuel_ID":2,
-    "TransactionDate":"2026-11-29T03:25:18+10:00",
-    "Price":2.039,
+    "TransactionDate":"2026-11-29T13:25:17+10:00",
+    "Price":2.019,
     "Name":"BP Smithfield Cairns",
     "Address":"Captain Cook Hwy",
     "Postcode":"4878",
@@ -872,7 +872,7 @@
   {
     "Site_ID":61470573,
     "Fuel_ID":3,
-    "TransactionDate":"2026-11-29T03:25:18+10:00",
+    "TransactionDate":"2026-11-29T13:25:17+10:00",
     "Price":2.499,
     "Name":"BP Earlville",
     "Address":"395 Mulgrave Rd & Mccoombe Rd",
@@ -882,7 +882,7 @@
   {
     "Site_ID":61470699,
     "Fuel_ID":3,
-    "TransactionDate":"2026-11-26T15:57:13+10:00",
+    "TransactionDate":"2026-11-29T09:51:00+10:00",
     "Price":2.549,
     "Name":"BP Kuranda",
     "Address":"3 Rob Veivers Drive",
@@ -912,7 +912,7 @@
   {
     "Site_ID":61477062,
     "Fuel_ID":3,
-    "TransactionDate":"2026-11-29T03:25:18+10:00",
+    "TransactionDate":"2026-11-29T13:25:17+10:00",
     "Price":2.489,
     "Name":"BP Smithfield Cairns",
     "Address":"Captain Cook Hwy",
@@ -1162,8 +1162,8 @@
   {
     "Site_ID":61402272,
     "Fuel_ID":5,
-    "TransactionDate":"2026-11-28T14:30:30+10:00",
-    "Price":2.115,
+    "TransactionDate":"2026-11-29T09:13:51+10:00",
+    "Price":2.095,
     "Name":"Mobil Brinsmead",
     "Address":"101-115 Brinsmead Road",
     "Postcode":"4870",
@@ -1242,8 +1242,8 @@
   {
     "Site_ID":61451561,
     "Fuel_ID":5,
-    "TransactionDate":"2026-11-28T07:30:26+10:00",
-    "Price":2.055,
+    "TransactionDate":"2026-11-29T09:11:37+10:00",
+    "Price":2.095,
     "Name":"Mobil Edmonton",
     "Address":"75 Bruce Hwy",
     "Postcode":"4869",
@@ -1342,7 +1342,7 @@
   {
     "Site_ID":61470573,
     "Fuel_ID":5,
-    "TransactionDate":"2026-11-29T03:25:18+10:00",
+    "TransactionDate":"2026-11-29T13:25:17+10:00",
     "Price":2.179,
     "Name":"BP Earlville",
     "Address":"395 Mulgrave Rd & Mccoombe Rd",
@@ -1362,8 +1362,8 @@
   {
     "Site_ID":61477062,
     "Fuel_ID":5,
-    "TransactionDate":"2026-11-29T03:25:18+10:00",
-    "Price":2.209,
+    "TransactionDate":"2026-11-29T13:25:17+10:00",
+    "Price":2.189,
     "Name":"BP Smithfield Cairns",
     "Address":"Captain Cook Hwy",
     "Postcode":"4878",
@@ -1712,7 +1712,7 @@
   {
     "Site_ID":61470573,
     "Fuel_ID":8,
-    "TransactionDate":"2026-11-29T03:25:18+10:00",
+    "TransactionDate":"2026-11-29T13:25:17+10:00",
     "Price":2.269,
     "Name":"BP Earlville",
     "Address":"395 Mulgrave Rd & Mccoombe Rd",
@@ -1722,8 +1722,8 @@
   {
     "Site_ID":61470699,
     "Fuel_ID":8,
-    "TransactionDate":"2026-11-26T15:57:13+10:00",
-    "Price":2.329,
+    "TransactionDate":"2026-11-29T09:51:00+10:00",
+    "Price":2.309,
     "Name":"BP Kuranda",
     "Address":"3 Rob Veivers Drive",
     "Postcode":"4881",
@@ -1752,8 +1752,8 @@
   {
     "Site_ID":61477062,
     "Fuel_ID":8,
-    "TransactionDate":"2026-11-29T03:25:18+10:00",
-    "Price":2.299,
+    "TransactionDate":"2026-11-29T13:25:17+10:00",
+    "Price":2.279,
     "Name":"BP Smithfield Cairns",
     "Address":"Captain Cook Hwy",
     "Postcode":"4878",
@@ -2082,8 +2082,8 @@
   {
     "Site_ID":61402073,
     "Fuel_ID":14,
-    "TransactionDate":"2026-11-28T06:32:17+10:00",
-    "Price":2.569,
+    "TransactionDate":"2026-11-29T06:32:18+10:00",
+    "Price":2.579,
     "Name":"Ampol Foodary Cairns Sheridan St",
     "Address":"131 Sheridan St",
     "Postcode":"4870",
