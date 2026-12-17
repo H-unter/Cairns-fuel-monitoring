@@ -302,8 +302,8 @@
   {
     "Site_ID":61470115,
     "Fuel_ID":2,
-    "TransactionDate":"2026-11-18T16:13:17+10:00",
-    "Price":2.259,
+    "TransactionDate":"2026-12-17T15:37:35+10:00",
+    "Price":2.109,
     "Name":"Thorpe Earthmoving",
     "Address":"14 Perkins Street",
     "Postcode":"4887",
@@ -542,8 +542,8 @@
   {
     "Site_ID":61477839,
     "Fuel_ID":2,
-    "TransactionDate":"2026-11-18T16:12:05+10:00",
-    "Price":2.259,
+    "TransactionDate":"2026-12-17T15:36:18+10:00",
+    "Price":2.109,
     "Name":"Wondecla Service Station",
     "Address":"1190 Longlands Gap Rd",
     "Postcode":"4887",
@@ -572,8 +572,8 @@
   {
     "Site_ID":61478243,
     "Fuel_ID":2,
-    "TransactionDate":"2026-12-16T15:15:07+10:00",
-    "Price":1.959,
+    "TransactionDate":"2026-12-17T14:40:05+10:00",
+    "Price":1.969,
     "Name":"NightOwl BP Anderson Street",
     "Address":"66-68 Anderson St",
     "Postcode":"4870",
@@ -832,8 +832,8 @@
   {
     "Site_ID":61470115,
     "Fuel_ID":3,
-    "TransactionDate":"2026-11-18T16:13:02+10:00",
-    "Price":2.709,
+    "TransactionDate":"2026-12-17T15:37:17+10:00",
+    "Price":2.509,
     "Name":"Thorpe Earthmoving",
     "Address":"14 Perkins Street",
     "Postcode":"4887",
@@ -852,8 +852,8 @@
   {
     "Site_ID":61470301,
     "Fuel_ID":3,
-    "TransactionDate":"2026-12-11T13:10:06+10:00",
-    "Price":2.419,
+    "TransactionDate":"2026-12-17T14:30:06+10:00",
+    "Price":2.399,
     "Name":"NightOwl BP Clifton Beach",
     "Address":"55-57 Endeavour Road",
     "Postcode":"4879",
@@ -902,8 +902,8 @@
   {
     "Site_ID":61477041,
     "Fuel_ID":3,
-    "TransactionDate":"2026-12-16T16:01:44+10:00",
-    "Price":2.239,
+    "TransactionDate":"2026-12-17T14:01:35+10:00",
+    "Price":2.219,
     "Name":"OOM Energy Cairns Central",
     "Address":"Cnr Martyn & Florence St",
     "Postcode":"4870",
@@ -982,8 +982,8 @@
   {
     "Site_ID":61477771,
     "Fuel_ID":3,
-    "TransactionDate":"2026-12-15T07:15:49+10:00",
-    "Price":2.459,
+    "TransactionDate":"2026-12-17T13:11:23+10:00",
+    "Price":2.409,
     "Name":"Eacham Fuels",
     "Address":"8 Pioneer Avenue",
     "Postcode":"4885",
@@ -1062,8 +1062,8 @@
   {
     "Site_ID":61477839,
     "Fuel_ID":3,
-    "TransactionDate":"2026-11-18T16:11:43+10:00",
-    "Price":2.709,
+    "TransactionDate":"2026-12-17T15:35:57+10:00",
+    "Price":2.509,
     "Name":"Wondecla Service Station",
     "Address":"1190 Longlands Gap Rd",
     "Postcode":"4887",
@@ -1310,6 +1310,16 @@
     "Fuel_Name":"Premium Unleaded 95"
   },
   {
+    "Site_ID":61470115,
+    "Fuel_ID":5,
+    "TransactionDate":"2026-12-17T15:37:54+10:00",
+    "Price":2.359,
+    "Name":"Thorpe Earthmoving",
+    "Address":"14 Perkins Street",
+    "Postcode":"4887",
+    "Fuel_Name":"Premium Unleaded 95"
+  },
+  {
     "Site_ID":61470145,
     "Fuel_ID":5,
     "TransactionDate":"2026-12-17T12:38:24+10:00",
@@ -1322,8 +1332,8 @@
   {
     "Site_ID":61470301,
     "Fuel_ID":5,
-    "TransactionDate":"2026-12-11T13:10:06+10:00",
-    "Price":2.099,
+    "TransactionDate":"2026-12-17T14:30:06+10:00",
+    "Price":2.069,
     "Name":"NightOwl BP Clifton Beach",
     "Address":"55-57 Endeavour Road",
     "Postcode":"4879",
@@ -1352,8 +1362,8 @@
   {
     "Site_ID":61477041,
     "Fuel_ID":5,
-    "TransactionDate":"2026-12-16T06:31:19+10:00",
-    "Price":2.005,
+    "TransactionDate":"2026-12-17T14:01:35+10:00",
+    "Price":2.055,
     "Name":"OOM Energy Cairns Central",
     "Address":"Cnr Martyn & Florence St",
     "Postcode":"4870",
@@ -1492,7 +1502,7 @@
   {
     "Site_ID":61477839,
     "Fuel_ID":5,
-    "TransactionDate":"2026-11-18T16:12:25+10:00",
+    "TransactionDate":"2026-12-17T15:36:39+10:00",
     "Price":2.359,
     "Name":"Wondecla Service Station",
     "Address":"1190 Longlands Gap Rd",
@@ -1692,8 +1702,8 @@
   {
     "Site_ID":61470301,
     "Fuel_ID":8,
-    "TransactionDate":"2026-12-16T15:05:08+10:00",
-    "Price":2.219,
+    "TransactionDate":"2026-12-17T14:30:06+10:00",
+    "Price":2.199,
     "Name":"NightOwl BP Clifton Beach",
     "Address":"55-57 Endeavour Road",
     "Postcode":"4879",
@@ -2202,8 +2212,8 @@
   {
     "Site_ID":61478243,
     "Fuel_ID":14,
-    "TransactionDate":"2026-12-14T17:10:07+10:00",
-    "Price":2.429,
+    "TransactionDate":"2026-12-17T14:40:05+10:00",
+    "Price":2.409,
     "Name":"NightOwl BP Anderson Street",
     "Address":"66-68 Anderson St",
     "Postcode":"4870",
