@@ -192,8 +192,8 @@
   {
     "Site_ID":61402891,
     "Fuel_ID":2,
-    "TransactionDate":"2026-12-05T11:50:27+10:00",
-    "Price":1.859,
+    "TransactionDate":"2026-12-19T21:00:11+10:00",
+    "Price":1.865,
     "Name":"Shell Express Edmonton",
     "Address":"9-11 Walker Rd (Cnr Hambledon Dr)",
     "Postcode":"4869",
@@ -362,7 +362,7 @@
   {
     "Site_ID":61477011,
     "Fuel_ID":2,
-    "TransactionDate":"2026-12-15T09:01:06+10:00",
+    "TransactionDate":"2026-12-20T08:30:40+10:00",
     "Price":1.875,
     "Name":"Liberty Manoora",
     "Address":"31-35 Reservoir Rd",
@@ -692,8 +692,8 @@
   {
     "Site_ID":61402827,
     "Fuel_ID":3,
-    "TransactionDate":"2026-12-15T09:50:07+10:00",
-    "Price":2.275,
+    "TransactionDate":"2026-12-20T09:05:08+10:00",
+    "Price":2.255,
     "Name":"United Cairns North",
     "Address":"238 Sheridan Street",
     "Postcode":"4870",
@@ -722,8 +722,8 @@
   {
     "Site_ID":61402891,
     "Fuel_ID":3,
-    "TransactionDate":"2026-12-05T11:50:28+10:00",
-    "Price":2.359,
+    "TransactionDate":"2026-12-19T21:00:23+10:00",
+    "Price":2.275,
     "Name":"Shell Express Edmonton",
     "Address":"9-11 Walker Rd (Cnr Hambledon Dr)",
     "Postcode":"4869",
@@ -892,8 +892,8 @@
   {
     "Site_ID":61477011,
     "Fuel_ID":3,
-    "TransactionDate":"2026-12-15T09:01:09+10:00",
-    "Price":2.275,
+    "TransactionDate":"2026-12-20T08:30:44+10:00",
+    "Price":2.255,
     "Name":"Liberty Manoora",
     "Address":"31-35 Reservoir Rd",
     "Postcode":"4870",
@@ -1742,7 +1742,7 @@
   {
     "Site_ID":61477011,
     "Fuel_ID":8,
-    "TransactionDate":"2026-12-15T09:01:07+10:00",
+    "TransactionDate":"2026-12-20T08:30:42+10:00",
     "Price":2.105,
     "Name":"Liberty Manoora",
     "Address":"31-35 Reservoir Rd",
@@ -1972,8 +1972,8 @@
   {
     "Site_ID":61402891,
     "Fuel_ID":12,
-    "TransactionDate":"2026-12-05T11:50:28+10:00",
-    "Price":1.819,
+    "TransactionDate":"2026-12-19T21:00:16+10:00",
+    "Price":1.825,
     "Name":"Shell Express Edmonton",
     "Address":"9-11 Walker Rd (Cnr Hambledon Dr)",
     "Postcode":"4869",
@@ -2032,7 +2032,7 @@
   {
     "Site_ID":61477011,
     "Fuel_ID":12,
-    "TransactionDate":"2026-12-15T09:01:08+10:00",
+    "TransactionDate":"2026-12-20T08:30:43+10:00",
     "Price":1.835,
     "Name":"Liberty Manoora",
     "Address":"31-35 Reservoir Rd",
@@ -2186,6 +2186,16 @@
     "Price":2.319,
     "Name":"NightOwl BP Manunda",
     "Address":"56-62 Alfred Street",
+    "Postcode":"4870",
+    "Fuel_Name":"Premium Diesel"
+  },
+  {
+    "Site_ID":61477011,
+    "Fuel_ID":14,
+    "TransactionDate":"2026-12-20T08:30:45+10:00",
+    "Price":2.285,
+    "Name":"Liberty Manoora",
+    "Address":"31-35 Reservoir Rd",
     "Postcode":"4870",
     "Fuel_Name":"Premium Diesel"
   },
